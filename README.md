@@ -7,6 +7,12 @@ An end-to-end Power BI dashboard that turns multi-year financial data into a sin
 <img width="1402" height="787" alt="Dashboard_Image" src="https://github.com/user-attachments/assets/b96465e8-5a66-4716-807a-2e62b3510053" />
 
 
+
+https://github.com/user-attachments/assets/9601f3eb-7bb0-4e20-8ed9-2fdb73f62f51
+
+
+
+
 ## 🚀 Project Overview
 
 Finance Insights is an enterprise-style reporting solution that simulates real-world financial decision-making. It goes beyond visualization: the goal is to help stakeholders understand what is driving profitability, where margin is being lost, and how performance compares with Last Year or Target.
